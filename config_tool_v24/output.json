@@ -1,0 +1,25 @@
+{
+  "SERVICE": "gateway",
+  "PORT": 8080,
+  "READTIMEOUT": 15.0,
+  "RETRYFACTOR": 0.25,
+  "HOSTS": [
+    "api.example.com",
+    "admin.example.com"
+  ],
+  "DATABASE": {
+    "HOST": "db-primary.internal",
+    "PORT": 5432,
+    "POOLSIZE": 32
+  },
+  "WORKERS": [
+    {
+      "NAME": "worker-alpha",
+      "WEIGHT": 10
+    },
+    {
+      "NAME": "worker-beta",
+      "WEIGHT": 20
+    }
+  ]
+}
